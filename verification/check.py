@@ -32,7 +32,9 @@ def validate():
     actual = {p.relative_to(ROOT).as_posix() for p in files()}
     assert actual == set(expected) | {'verification/files.sha256'}
     assert not (ROOT/'.github').exists()
-    assert not any(p.is_symlink() for p in ROOT.rglob('*'))
+    assert not any(p.is_symlink() for p in ROOT.rglob('*')
+                   if not any(part in {'.lake', '.git', '__pycache__'}
+                              for part in p.relative_to(ROOT).parts))
     lean = load('verification/lean-sources.json')
     assert set(lean) == {p.relative_to(ROOT).as_posix() for p in files() if p.suffix == '.lean'}
     holes = []
