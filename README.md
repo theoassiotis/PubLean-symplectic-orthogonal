@@ -15,6 +15,14 @@ bash scripts/verify-comparator.sh painleve
 bash scripts/verify-comparator.sh nanoda
 ```
 
-The Python command performs source checks. The shell scripts also run Lean checks and the comparator as described in [VERIFICATION.md](VERIFICATION.md). Historical results and the completed source preparation checks appear in [VERIFICATION_REPORT.md](VERIFICATION_REPORT.md). That report specifies their source coverage and the checks still requiring execution on this package.
+The Python command performs source checks. The shell scripts run the Lean checks
+and Comparator as described in [VERIFICATION.md](VERIFICATION.md).
+
+A fresh Cloud checkout passed the ordinary build, the Solution build and all 23
+exact-type/axiom checks on 10 December 2026. The project and required bundled
+companion sources compiled freshly using pinned public dependency caches.
+The [verification report](VERIFICATION_REPORT.md) records the completed build and
+checks, separately from the preserved historical Comparator and independent-kernel
+results.
 
 The main library and bundled companion code are distributed under the Apache License 2.0. See [LICENSE](LICENSE), [DEPENDENCIES.md](DEPENDENCIES.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [REFERENCES.md](REFERENCES.md).
