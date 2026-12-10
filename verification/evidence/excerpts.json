@@ -1,0 +1,38 @@
+[
+  {
+    "file": "axioms.log",
+    "original_sha256": "9981a3fc27aea938d3e4d6408179e1b106bc0e3d3b898feccf1ebec11811277d",
+    "excerpt_sha256": "bf8da36e15be4c96d17ce1d2add4c3640ae0d792e8145510377c503939c48a65",
+    "editing": "Removed launcher command, environment identity and development source revision. Mathematical and checker output retained."
+  },
+  {
+    "file": "ordinary.log",
+    "original_sha256": "01cdc1ee9327fab6ccbff3b5dd2f87d6cf0f5291f031e3b800894224f76905ed",
+    "excerpt_sha256": "9bc47524c4c7cb90f23ba116bfe40b91f3611f2444372e67700545fb06262858",
+    "editing": "Removed launcher command, environment identity and development source revision. Mathematical and checker output retained. Renamed the statement-probe status label to its mathematical purpose."
+  },
+  {
+    "file": "challenge-imports.txt",
+    "original_sha256": "dc9b7525712dcbd45dbc2346bee9ded66ab3cfb42eaab10bf65500275b77ff04",
+    "excerpt_sha256": "95648a917a861d9a94cd3269e07bbbbb89fadbae74d9293de675885568353ffc",
+    "editing": "Removed launcher command, environment identity and development source revision. Mathematical and checker output retained."
+  },
+  {
+    "file": "painleve.log",
+    "original_sha256": "aa8548d4d259c1cde9e8073d6a49d441baef6412580d42d5a91a1b84789a2884",
+    "excerpt_sha256": "edd7ca0673dab3297709766424e398ec0639543e6afb830b1d4d3ce435933b47",
+    "editing": "Removed launcher command, environment identity and development source revision. Mathematical and checker output retained."
+  },
+  {
+    "file": "asymptotics.log",
+    "original_sha256": "9351234f6df4e1ef3cfa450814dbab4c58a1f65d3c5605c7088f1c887f968c5a",
+    "excerpt_sha256": "5d1bc1bd24407010b48c0fa3a0fac1424a21a794b2e3b61f269858716a7fc8ff",
+    "editing": "Removed launcher command, environment identity and development source revision. Mathematical and checker output retained."
+  },
+  {
+    "file": "nanoda.log",
+    "original_sha256": "ba6e44e9b2b3f3e68d921cdf973a8da783100bb29ab4b5a796d3e358ec2a0bb8",
+    "excerpt_sha256": "03326ddfcd636b892be4060a6aafb28acad15e1c171d2f17fedac2bf8f358f3f",
+    "editing": "Removed launcher command, environment identity and development source revision. Mathematical and checker output retained."
+  }
+]

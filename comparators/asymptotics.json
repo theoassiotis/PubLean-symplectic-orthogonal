@@ -1,0 +1,23 @@
+{
+  "challenge_module": "PaperComparator.Challenge",
+  "solution_module": "PaperComparator.Solution",
+  "theorem_names": [
+    "PaperComparator.bessel_lawExists",
+    "PaperComparator.bessel_orderedLaw",
+    "PaperComparator.jacobi_isProbability",
+    "PaperComparator.proposition2_1",
+    "PaperComparator.proposition2_5",
+    "PaperComparator.exists_jacobiElementary_coupling",
+    "PaperComparator.theorem1_3_USp",
+    "PaperComparator.theorem1_3_SO",
+    "PaperComparator.proposition1_4",
+    "PaperComparator.corollary1_8",
+    "PaperComparator.corollary1_10",
+    "PaperComparator.corollary1_12"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

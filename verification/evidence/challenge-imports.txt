@@ -1,0 +1,11 @@
+Historical check, 6 December 2026. Selected output.
+Repository modules transitively imported by PaperComparator.Challenge:
+SymplecticOrthogonal.Applications
+SymplecticOrthogonal.Ensembles
+SymplecticOrthogonal.FinitePowerSums
+SymplecticOrthogonal.GroupMoments
+SymplecticOrthogonal.Groups
+SymplecticOrthogonal.Painleve
+SymplecticOrthogonal.PainleveAlgebra
+SymplecticOrthogonal.PowerSums
+Pinned external imports are resolved by the repository manifest.

@@ -1,0 +1,28 @@
+Historical check, 6 December 2026. Selected output.
+'PaperComparator.bessel_lawExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.bessel_orderedLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.jacobi_isProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.proposition2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.proposition2_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.exists_jacobiElementary_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.theorem1_3_USp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.theorem1_3_SO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.proposition1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.corollary1_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.corollary1_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.corollary1_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.proposition4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.proposition4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.jacobi_painleveV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.jacobi_painleveV_of_admissible_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.bessel_painleveIII' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.theorem1_9_via_shiftedHankel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.theorem1_6_via_shiftedHankel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.corollary1_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.elementaryLaplaceRepresentation_via_shiftedHankel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperComparator.polynomialDerivativeConstant_laplaceRepresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperComparator.besselLaplace_eq_exp_integral_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]

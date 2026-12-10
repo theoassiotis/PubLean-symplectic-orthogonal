@@ -1,0 +1,21 @@
+Historical check, 6 December 2026. Selected output.
+Judge: timeout 2700 lake comparator --config PaperComparator/painleve.json
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+bubblewrap 0.12.0
+Elapsed wall time, approximately 454s
+Status (check, exit code)
+dependency-revisions	0
+bubblewrap	0
+painleve	0
+Raw judge log SHA-256: 2827c496baefe1adbe5f7d561675c77b39be872e5049f04782e6c2d0b38c4523
+Selected judge output
+Resolving dependencies
+Building PaperComparator.Challenge
+Build completed successfully (3302 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PaperComparator.proposition4_1, PaperComparator.proposition4_2, PaperComparator.jacobi_painleveV, PaperComparator.jacobi_painleveV_of_admissible_shapes, PaperComparator.bessel_painleveIII, PaperComparator.theorem1_9_via_shiftedHankel, PaperComparator.theorem1_6_via_shiftedHankel, PaperComparator.corollary1_7, PaperComparator.elementaryLaplaceRepresentation_via_shiftedHankel, PaperComparator.polynomialDerivativeConstant_laplaceRepresentation, PaperComparator.besselLaplace_eq_exp_integral_sigma, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from PaperComparator.Challenge
+Building PaperComparator.Solution
+Build completed successfully (6563 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PaperComparator.proposition4_1, PaperComparator.proposition4_2, PaperComparator.jacobi_painleveV, PaperComparator.jacobi_painleveV_of_admissible_shapes, PaperComparator.bessel_painleveIII, PaperComparator.theorem1_9_via_shiftedHankel, PaperComparator.theorem1_6_via_shiftedHankel, PaperComparator.corollary1_7, PaperComparator.elementaryLaplaceRepresentation_via_shiftedHankel, PaperComparator.polynomialDerivativeConstant_laplaceRepresentation, PaperComparator.besselLaplace_eq_exp_integral_sigma, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from PaperComparator.Solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

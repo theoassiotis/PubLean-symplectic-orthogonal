@@ -1,0 +1,22 @@
+{
+  "challenge_module": "PaperComparator.Challenge",
+  "solution_module": "PaperComparator.Solution",
+  "theorem_names": [
+    "PaperComparator.proposition4_1",
+    "PaperComparator.proposition4_2",
+    "PaperComparator.jacobi_painleveV",
+    "PaperComparator.jacobi_painleveV_of_admissible_shapes",
+    "PaperComparator.bessel_painleveIII",
+    "PaperComparator.theorem1_9_via_shiftedHankel",
+    "PaperComparator.theorem1_6_via_shiftedHankel",
+    "PaperComparator.corollary1_7",
+    "PaperComparator.elementaryLaplaceRepresentation_via_shiftedHankel",
+    "PaperComparator.polynomialDerivativeConstant_laplaceRepresentation",
+    "PaperComparator.besselLaplace_eq_exp_integral_sigma"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

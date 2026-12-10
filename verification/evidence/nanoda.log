@@ -1,0 +1,23 @@
+Historical check, 6 December 2026. Selected output.
+Judge: timeout 2700 lake comparator --config PaperComparator/nanoda.json
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+bubblewrap 0.12.0
+Elapsed wall time, approximately 197s
+Status (check, exit code)
+dependency-revisions	0
+bubblewrap	0
+nanoda	0
+Raw judge log SHA-256: 5b7da6e3b48c955f27be7e6e36a4f1ed2d901843652689641f6a1ad374abd5c4
+Selected judge output
+Resolving dependencies
+Building PaperComparator.Challenge
+Build completed successfully (3302 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PaperComparator.proposition2_1, PaperComparator.theorem1_9_via_shiftedHankel, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from PaperComparator.Challenge
+Building PaperComparator.Solution
+Build completed successfully (6563 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PaperComparator.proposition2_1, PaperComparator.theorem1_9_via_shiftedHankel, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from PaperComparator.Solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

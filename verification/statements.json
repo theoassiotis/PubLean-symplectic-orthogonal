@@ -1,0 +1,235 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "declaration": "PaperComparator.bessel_lawExists",
+      "production_declaration": "SymplecticOrthogonal.bessel_lawExists",
+      "signature": "theorem bessel_lawExists :\n  ∀ a : ℝ, -1 < a → ∃ ν : ProbabilityMeasure InverseWishart.Omega, IsBesselLaw a ν",
+      "signature_token_sha256": "6876e016d2f8afab8569b2d35089bbc8df7747d6bb9d1c41fb1e646557d509b5",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.bessel_orderedLaw",
+      "production_declaration": "SymplecticOrthogonal.bessel_orderedLaw",
+      "signature": "theorem bessel_orderedLaw :\n  ∀ (a : ℝ) (ν : ProbabilityMeasure InverseWishart.Omega), -1 < a → IsBesselLaw a ν →\n    (∀ᵐ ω ∂ν.toMeasure, StrictMono (besselPoint ω) ∧\n      (∀ j, 0 < besselPoint ω j) ∧ infinitePowerSumENNReal 1 (besselPoint ω) < ∞) ∧\n    ∀ ν' : ProbabilityMeasure InverseWishart.Omega, IsBesselLaw a ν' →\n      ν.map besselPoint = ν'.map besselPoint",
+      "signature_token_sha256": "271a417171406644439254726b060cf16e6f05d7872ac1911b7dabdfa00f4b2b",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.jacobi_isProbability",
+      "production_declaration": "SymplecticOrthogonal.jacobi_isProbability",
+      "signature": "theorem jacobi_isProbability :\n  ∀ (N : ℕ) (a b : ℝ), -1 < a → -1 < b → IsProbabilityMeasure (jacobiLaw N a b)",
+      "signature_token_sha256": "ad80cd86fa1ffab3df582ea454a1e12c3a58622f25ac7e2d803ecfe4d77ad1cc",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.proposition2_1",
+      "production_declaration": "SymplecticOrthogonal.proposition2_1",
+      "signature": "theorem proposition2_1 :\n  ∀ (μ : (N : ℕ) → ProbabilityMeasure (Fin N → ℝ)) (ν : ProbabilityMeasure (ℕ → ℝ)),\n    PowerSumHypotheses μ ν →\n    (∀ k : ℕ, ∀ᵐ x ∂ν.toMeasure, infinitePowerSumENNReal (k + 1) x < ∞) ∧\n    (∀ m : ℕ, Tendsto (fun N => (μ N).map (finitePowerVector m)) atTop\n      (𝓝 (ν.map (infinitePowerVector m)))) ∧\n    ∀ (r : ℝ), 1 ≤ r → HasUniformFirstPowerMoment μ r →\n      ∀ (m : ℕ) (h : Fin m → ℝ), (∀ k, 0 ≤ h k) → momentWeight h < r →\n        (∀ N, Integrable (fun x => powerMoment h (finitePowerVector m x)) (μ N).toMeasure) ∧\n        Integrable (fun x => powerMoment h (infinitePowerVector m x)) ν.toMeasure ∧\n        Tendsto (fun N => ∫ x, powerMoment h (finitePowerVector m x) ∂(μ N).toMeasure)\n          atTop (𝓝 (∫ x, powerMoment h (infinitePowerVector m x) ∂ν.toMeasure))",
+      "signature_token_sha256": "446c8714a0c8af2f89a69d6dcc30221e00ff603daa6a0fd9e515ab3e8ae29e39",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.proposition2_5",
+      "production_declaration": "SymplecticOrthogonal.proposition2_5",
+      "signature": "theorem proposition2_5 :\n  ∀ (a b : ℝ) (ν : ProbabilityMeasure InverseWishart.Omega),\n    0 < a → -1 < b → IsBesselLaw a ν →\n    ∀ (m : ℕ),\n      (∀ f : BoundedContinuousFunction (Fin m → ℝ) ℝ,\n        Tendsto (fun N : ℕ => ∫ x, f (fun k => scaledJacobiPowerSum (k.val + 1) x)\n          ∂jacobiLaw N a b) atTop (𝓝 (∫ ω, f (fun k => besselPowerSum (k.val + 1) ω)\n          ∂ν.toMeasure))) ∧\n      ∀ h : Fin m → ℝ, (∀ k, 0 ≤ h k) →\n        (∃ r : ℕ, momentWeight h < (r : ℝ) ∧ (r : ℝ) < a + 1) →\n        (∀ N : ℕ, Integrable (fun x => powerMoment h (fun k =>\n          scaledJacobiPowerSum (k.val + 1) x)) (jacobiLaw N a b)) ∧\n        Integrable (fun ω => powerMoment h (fun k => besselPowerSum (k.val + 1) ω))\n          ν.toMeasure ∧\n        Tendsto (fun N : ℕ => ∫ x, powerMoment h (fun k =>\n          scaledJacobiPowerSum (k.val + 1) x) ∂jacobiLaw N a b) atTop\n          (𝓝 (∫ ω, powerMoment h (fun k => besselPowerSum (k.val + 1) ω) ∂ν.toMeasure))",
+      "signature_token_sha256": "6728a86f18a4d1d4b6fb1cd1219339ad2529759b1599866bb6b473cce7314ffd",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.exists_jacobiElementary_coupling",
+      "production_declaration": "SymplecticOrthogonal.exists_jacobiElementary_coupling",
+      "signature": "theorem exists_jacobiElementary_coupling (a b : ℝ) (ha : 0 < a) (hb : -1 < b)\n    {ν : ProbabilityMeasure InverseWishart.Omega} (hν : IsBesselLaw a ν) (m : ℕ) :\n    ∃ c : ProbabilityMeasure ((ℕ → (Fin m → ℝ)) × (Fin m → ℝ)),\n      ∃ J : ℕ → ((ℕ → (Fin m → ℝ)) × (Fin m → ℝ)) → Fin m → ℝ,\n        (∀ n, Measurable (J n)) ∧\n        (∀ n, c.toMeasure.map (J n) = (jacobiLaw (n + 1) a b).map\n          (fun x k => finiteElementary (k.val + 1) (fun j => (x j)⁻¹))) ∧\n        c.toMeasure.map Prod.snd =\n          ν.toMeasure.map (fun ω k => besselElementary (k.val + 1) ω) ∧\n        ∀ᵐ p ∂c.toMeasure, Tendsto\n          (fun n k => J n p k / ((n + 1 : ℕ) : ℝ) ^ (2 * (k.val + 1)))\n          atTop (𝓝 p.2)",
+      "signature_token_sha256": "1fc485bedd57ef5bdaa8ac8f33d5a1e391496f3b35d29eaaa86f42d05a027903",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.theorem1_3_USp",
+      "production_declaration": "SymplecticOrthogonal.theorem1_3_USp",
+      "signature": "theorem theorem1_3_USp :\n  ∀ (m : ℕ) (h₀ : ℝ) (h : Fin m → ℝ) (ν : ProbabilityMeasure InverseWishart.Omega),\n    0 ≤ h₀ → (∀ k, 0 ≤ h k) → IsBesselLaw (h₀ + (∑ k, h k) + 1 / 2) ν →\n    let s := h₀ + ∑ k, h k\n    Integrable (derivativeLimitMoment h) ν.toMeasure ∧\n    Tendsto (fun N : ℕ => uspJointMoment N h₀ h /\n      Real.rpow (N : ℝ) (s * (s + 1) / 2 + momentWeight h)) atTop\n      (𝓝 (uspBarnesConstant s * ∫ ω, derivativeLimitMoment h ω ∂ν.toMeasure))",
+      "signature_token_sha256": "61a1c7b97fdf82bd3ab817828ca8ecdace8c8243db6d60af8f6ee0d59008802e",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.theorem1_3_SO",
+      "production_declaration": "SymplecticOrthogonal.theorem1_3_SO",
+      "signature": "theorem theorem1_3_SO :\n  ∀ (m : ℕ) (h₀ : ℝ) (h : Fin m → ℝ) (ν : ProbabilityMeasure InverseWishart.Omega),\n    1 / 2 < h₀ → (∀ k, 0 ≤ h k) → IsBesselLaw (h₀ + (∑ k, h k) - 1 / 2) ν →\n    let s := h₀ + ∑ k, h k\n    Integrable (derivativeLimitMoment h) ν.toMeasure ∧\n    Tendsto (fun N : ℕ => soJointMoment N h₀ h /\n      Real.rpow (N : ℝ) (s * (s - 1) / 2 + momentWeight h)) atTop\n      (𝓝 (soBarnesConstant s * ∫ ω, derivativeLimitMoment h ω ∂ν.toMeasure))",
+      "signature_token_sha256": "0d77c3b8472e535ab9e31fa5562bb82081322964a44012baabc088eeb6288719",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.proposition1_4",
+      "production_declaration": "SymplecticOrthogonal.proposition1_4",
+      "signature": "theorem proposition1_4 :\n  ∀ (m : ℕ) (a : ℝ) (h : Fin (m + 1) → ℕ) (ν : ProbabilityMeasure InverseWishart.Omega),\n    0 < a → IsBesselLaw a ν → h (Fin.last m) ≠ 0 →\n    (∑ k, (h k : ℝ)) < a + 1 →\n    let Q := elementaryWeight h\n    Integrable (besselElementaryMoment h) ν.toMeasure ∧\n    (∀ j ∈ Finset.Icc (m + 1) Q, Integrable (elementaryMoment h)\n      (InverseWishart.laguerreEigenvalueLaw a j)) ∧\n    (∫ ω, besselElementaryMoment h ω ∂ν.toMeasure) =\n      (1 / (Nat.factorial Q : ℝ)) *\n        ∑ j ∈ Finset.Icc (m + 1) Q, (-1 : ℝ) ^ (Q + j) * (Nat.choose Q j : ℝ) *\n          (∫ x, elementaryMoment h x ∂InverseWishart.laguerreEigenvalueLaw a j)",
+      "signature_token_sha256": "27e1678a43ddb3d1f902974097bf8b07e08b8ce4a6e25f657fc8c61f10d7c782",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.corollary1_8",
+      "production_declaration": "SymplecticOrthogonal.corollary1_8",
+      "signature": "theorem corollary1_8 :\n  (∀ s : ℝ, 1 / 2 < s →\n    Tendsto (fun N : ℕ => uspRatio N 2 s) atTop\n      (𝓝 (4 * (2 * s ^ 3 + 5 * s ^ 2 + 2 * s - 2) /\n        ((2 * s + 1) * (2 * s - 1) * (2 * s + 3)))) ∧\n    Tendsto (fun N : ℕ => uspRatio N 4 s) atTop\n      (𝓝 (16 * (4 * s ^ 6 + 56 * s ^ 5 + 307 * s ^ 4 + 806 * s ^ 3 +\n        967 * s ^ 2 + 380 * s + 36) /\n        ((2 * s + 1) ^ 2 * (2 * s + 7) * (2 * s + 5) * (2 * s + 3) * (2 * s - 1))))) ∧\n  ∀ s : ℝ, 3 / 2 < s →\n    Tendsto (fun N : ℕ => soRatio N 2 s) atTop\n      (𝓝 (4 * (2 * s ^ 3 - s ^ 2 - 2 * s - 1) /\n        ((2 * s - 1) * (2 * s - 3) * (2 * s + 1)))) ∧\n    Tendsto (fun N : ℕ => soRatio N 4 s) atTop\n      (𝓝 (16 * (4 * s ^ 6 + 32 * s ^ 5 + 87 * s ^ 4 + 58 * s ^ 3 -\n        109 * s ^ 2 - 108 * s + 72) /\n        ((2 * s - 1) ^ 2 * (2 * s + 5) * (2 * s + 3) * (2 * s + 1) * (2 * s - 3))))",
+      "signature_token_sha256": "e0ffcd437a40ba06003f00bfb8fdffcb59db94e35538daa3c9990cf6e703745e",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.corollary1_10",
+      "production_declaration": "SymplecticOrthogonal.corollary1_10",
+      "signature": "theorem corollary1_10 :\n  ∀ (m : ℕ) (h₀ : ℝ) (h : Fin m → ℕ) (ν : ProbabilityMeasure InverseWishart.Omega),\n    0 ≤ h₀ → IsBesselLaw (h₀ + (∑ k, (h k : ℝ)) - 1 / 2) ν →\n    let hReal : Fin m → ℝ := fun k => h k\n    let s := h₀ + ∑ k, hReal k\n    Integrable (derivativeLimitMoment hReal) ν.toMeasure ∧\n    Tendsto (fun N : ℕ => soJointMoment N h₀ hReal /\n      Real.rpow (N : ℝ) (s * (s - 1) / 2 + momentWeight hReal)) atTop\n      (𝓝 (soBarnesConstant s * ∫ ω, derivativeLimitMoment hReal ω ∂ν.toMeasure))",
+      "signature_token_sha256": "c38520063f58c5680bf6aadfc5b8e201bd0051d3c3147662957ab6f586da5921",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.corollary1_12",
+      "production_declaration": "SymplecticOrthogonal.corollary1_12",
+      "signature": "theorem corollary1_12 :\n  ∀ (s k : ℕ), 0 < s → 0 < k →\n    (∀ ν : ProbabilityMeasure InverseWishart.Omega, IsBesselLaw ((s : ℝ) + 1 / 2) ν →\n      PolynomialDerivativeConstantIntegrable s k ν ∧\n      Tendsto (fun N : ℕ => uspPolynomialMoment N s k /\n        Real.rpow (N : ℝ) ((s : ℝ) * (s + 1) / 2 + (k : ℝ) * s)) atTop\n        (𝓝 (uspBarnesConstant s * polynomialDerivativeConstant s k ν))) ∧\n    ∀ ν : ProbabilityMeasure InverseWishart.Omega, IsBesselLaw ((s : ℝ) - 1 / 2) ν →\n      PolynomialDerivativeConstantIntegrable s k ν ∧\n      Tendsto (fun N : ℕ => soPolynomialMoment N s k /\n        Real.rpow (N : ℝ) ((s : ℝ) * (s - 1) / 2 + (k : ℝ) * s)) atTop\n        (𝓝 (soBarnesConstant s * polynomialDerivativeConstant s k ν))",
+      "signature_token_sha256": "7266d726929e2b5acad82abb6ca4ebd8451cc3809cfacc622aba1b489f01cccf",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.proposition4_1",
+      "production_declaration": "SymplecticOrthogonal.proposition4_1",
+      "signature": "theorem proposition4_1 :\n  ∀ (N k : ℕ) (a b : ℝ) (n : Fin k → ℕ),\n    0 < N → -1 < b → (insertionWeight n : ℝ) - 1 < a →\n    0 < jacobiShiftedHankel N a b 0 (fun _ => 0) ∧\n    ∀ t : ℝ, 0 ≤ t →\n      let f := fun x : Fin N → ℝ =>\n        Real.exp (-t * finitePowerSum 1 x) * ∏ i, finitePowerSum (i.val + 2) x ^ n i\n      Integrable f (jacobiLaw N a b) ∧\n      (∫ x, f x ∂jacobiLaw N a b) =\n        jacobiMixedHankel N a b t n / jacobiShiftedHankel N a b 0 (fun _ => 0)",
+      "signature_token_sha256": "ae9a64c564d4a149ad79ef7d50a3f3c52dd037938ca9c85a8bd0e1a19a2421e6",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.proposition4_2",
+      "production_declaration": "SymplecticOrthogonal.proposition4_2",
+      "signature": "theorem proposition4_2 :\n  ∀ (a : ℝ) (νMinus ν νPlus : ProbabilityMeasure InverseWishart.Omega),\n    1 < a → IsBesselLaw (a - 2) νMinus → IsBesselLaw a ν → IsBesselLaw (a + 2) νPlus →\n    ∀ t : ℝ, 0 ≤ t →\n      let F := besselLaplace ν\n      besselLaplace νMinus t * besselLaplace νPlus t =\n        a ^ 2 * (a ^ 2 - 1) * (iteratedDerivWithin 2 F (Ici 0) t * F t -\n          (derivWithin F (Ici 0) t) ^ 2)",
+      "signature_token_sha256": "84c8b48b5618e52d5d538867867430e03baca2abdd554c6b7c7405982b86817b",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.jacobi_painleveV",
+      "production_declaration": "SymplecticOrthogonal.jacobi_painleveV",
+      "signature": "theorem jacobi_painleveV :\n  ∀ (N : ℕ) (a b t : ℝ), 0 < N → 0 < a → -1 < b → 0 < t →\n    let σ := jacobiSigma N a b\n    let p := deriv σ t\n    let q := iteratedDeriv 2 σ t\n    (t * q) ^ 2 = jacobiSigmaRhs (N : ℝ) a b t (σ t) p",
+      "signature_token_sha256": "c4d65767af12272b89ba3e416f035c8b6261ba4aa85e39d046ee2c2d194f8bd3",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.jacobi_painleveV_of_admissible_shapes",
+      "production_declaration": "SymplecticOrthogonal.jacobi_painleveV_of_admissible_shapes",
+      "signature": "theorem jacobi_painleveV_of_admissible_shapes (N : ℕ) (a b t : ℝ) :\n    0 < N → -1 < a → -1 < b → 0 < t →\n    let σ := jacobiSigma N a b\n    let p := deriv σ t\n    let q := iteratedDeriv 2 σ t\n    (t * q) ^ 2 = jacobiSigmaRhs (N : ℝ) a b t (σ t) p",
+      "signature_token_sha256": "ddea5a2f3774e73a06225067ff383b497acda2603039024c04ffc06ad8dc4393",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.bessel_painleveIII",
+      "production_declaration": "SymplecticOrthogonal.bessel_painleveIII",
+      "signature": "theorem bessel_painleveIII :\n  ∀ (a : ℝ) (ν : ProbabilityMeasure InverseWishart.Omega), -1 < a → IsBesselLaw a ν →\n    let τ := besselSigma ν\n    (∀ t : ℝ, 0 < t →\n      (t * iteratedDeriv 2 τ t) ^ 2 + 4 * deriv τ t ^ 2 * (t * deriv τ t - τ t) -\n        (a * deriv τ t + 1) ^ 2 = 0) ∧\n    (0 < a → ContinuousWithinAt τ (Ici 0) 0 ∧ τ 0 = 0) ∧\n    (1 < a → HasDerivWithinAt τ (-1 / a) (Ici 0) 0)",
+      "signature_token_sha256": "7d63d8478dd3856c8eca8aca1d557c3238bff01f8bd1d6dd3adf3a031265d942",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.theorem1_9_via_shiftedHankel",
+      "production_declaration": "SymplecticOrthogonal.theorem1_9_via_shiftedHankel",
+      "signature": "theorem theorem1_9_via_shiftedHankel :\n  ∀ (k : ℕ) (n : Fin k → ℕ), 0 < ∑ i, n i →\n    let W := insertionWeight n\n    let D := derivativeBound n\n    ∃ A : Fin (D + 1) → JacobiCoefficient,\n      (∀ m, (A m).natDegree ≤ W - 1 ∧\n        (∀ j, ((A m).coeff j).natDegree ≤ 2 * D) ∧\n        (∀ j l, (((A m).coeff j).coeff l).totalDegree ≤ D) ∧\n        (1 ≤ m.val → Polynomial.X ^ (m.val - 1) ∣ A m)) ∧\n      ∀ (N : ℕ) (a b : ℝ), 0 < N → -1 < b → (W : ℝ) - 1 < a →\n        (∀ t : ℝ, 0 ≤ t → Integrable (jacobiMixedIntegrand n t) (jacobiLaw N a b)) ∧\n        ExtendsFromPositive\n          (laplaceRepresentation W D (fun m => evalJacobiCoefficient N a b (A m))\n            (jacobiLaplace N a b))\n          (jacobiMixed N a b n)",
+      "signature_token_sha256": "0e2366d12869e1c0daea49d75dc9ea8f720ca53eb96a1999698bc450c40c7751",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.theorem1_6_via_shiftedHankel",
+      "production_declaration": "SymplecticOrthogonal.theorem1_6_via_shiftedHankel",
+      "signature": "theorem theorem1_6_via_shiftedHankel :\n  ∀ (k : ℕ) (n : Fin k → ℕ), 0 < ∑ i, n i →\n    let W := insertionWeight n\n    let D := derivativeBound n\n    ∃ A : Fin (D + 1) → Polynomial (Polynomial ℝ),\n      (∀ m, (A m).natDegree ≤ D - 1 ∧ (∀ j, ((A m).coeff j).natDegree ≤ D) ∧\n        (1 ≤ m.val → Polynomial.X ^ (m.val - 1) ∣ A m)) ∧\n      ∀ (a : ℝ) (ν : ProbabilityMeasure InverseWishart.Omega),\n        (W : ℝ) - 1 < a → IsBesselLaw a ν →\n        (∀ t : ℝ, 0 ≤ t → Integrable (besselMixedIntegrand n t) ν.toMeasure) ∧\n        ExtendsFromPositive\n          (laplaceRepresentation W D (fun m => (A m).map (Polynomial.evalRingHom a))\n            (besselLaplace ν))\n          (besselMixed ν n)",
+      "signature_token_sha256": "08c6efff4bd271e45c5c684130754a2557cfc8f2e63eb76eb283d4fef13fc586",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.corollary1_7",
+      "production_declaration": "SymplecticOrthogonal.corollary1_7",
+      "signature": "theorem corollary1_7 :\n  ∀ (a : ℝ) (ν : ProbabilityMeasure InverseWishart.Omega), IsBesselLaw a ν →\n    let F := besselLaplace ν\n    (1 < a → ExtendsFromPositive (fun t => (a * deriv F t + F t) / t)\n      (besselMixed ν (fun _ : Fin 1 => 1))) ∧\n    (3 < a → ExtendsFromPositive (fun t =>\n      ((a ^ 2 + 2) * t * iteratedDeriv 2 F t + (-3 * a ^ 2 + 2 * a * t) * deriv F t +\n        (t - 3 * a) * F t) / t ^ 3)\n      (besselMixed ν (fun _ : Fin 1 => 2)))",
+      "signature_token_sha256": "2e1339723014a7641331363fd018001609a27a7333aa6ab154a60624bd703359",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.elementaryLaplaceRepresentation_via_shiftedHankel",
+      "production_declaration": "SymplecticOrthogonal.elementaryLaplaceRepresentation_via_shiftedHankel",
+      "signature": "theorem elementaryLaplaceRepresentation_via_shiftedHankel :\n  ∀ (m : ℕ) (h : Fin m → ℕ),\n    let W := elementaryWeight h\n    ∃ A : Fin (W + 1) → Polynomial (Polynomial ℝ),\n      ∀ (a : ℝ) (ν : ProbabilityMeasure InverseWishart.Omega),\n        0 < a → (∑ j, (h j : ℝ)) < a + 1 → IsBesselLaw a ν →\n        (∀ t : ℝ, 0 ≤ t → Integrable (besselElementaryLaplaceIntegrand h t) ν.toMeasure) ∧\n        ExtendsFromPositive\n          (laplaceRepresentation W W (fun j => (A j).map (Polynomial.evalRingHom a))\n            (besselLaplace ν))\n          (fun t => ∫ ω, besselElementaryLaplaceIntegrand h t ω ∂ν.toMeasure)",
+      "signature_token_sha256": "07931ebbfa23a117b9dadab62cfd3d2c0b99f8f3c1fca0372a3218d268468764",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.polynomialDerivativeConstant_laplaceRepresentation",
+      "production_declaration": "SymplecticOrthogonal.polynomialDerivativeConstant_laplaceRepresentation",
+      "signature": "theorem polynomialDerivativeConstant_laplaceRepresentation (s k : ℕ) :\n    let W := s*(k/2)\n    ∃ A : Fin (W+1) → Polynomial (Polynomial ℝ),\n      ∀ (a : ℝ) (ν : ProbabilityMeasure InverseWishart.Omega),\n        0 < a → (s:ℝ) < a+1 → IsBesselLaw a ν →\n        let R := laplaceRepresentation W W (fun j => (A j).map (Polynomial.evalRingHom a))\n          (besselLaplace ν)\n        (∀ t : ℝ, 0 < t → R t =\n          ∫ ω, Real.exp (-t * besselPowerSum 1 ω) * derivativeLimit k ω ^ s ∂ν.toMeasure) ∧\n        Tendsto R (𝓝[>] 0) (𝓝 (polynomialDerivativeConstant s k ν))",
+      "signature_token_sha256": "11c4863ddc50b06a83fd929f5381e1bf343052150c6ad47e358d89a9afaaebbe",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    },
+    {
+      "declaration": "PaperComparator.besselLaplace_eq_exp_integral_sigma",
+      "production_declaration": "SymplecticOrthogonal.besselLaplace_eq_exp_integral_sigma",
+      "signature": "theorem besselLaplace_eq_exp_integral_sigma {a : ℝ} (ha : 0 < a)\n    {ν : ProbabilityMeasure InverseWishart.Omega} (hν : IsBesselLaw a ν)\n    {t : ℝ} (ht : 0 ≤ t) :\n    besselLaplace ν t = Real.exp (∫ u in 0..t, besselSigma ν u / u)",
+      "signature_token_sha256": "2b2102e46f6929f32feba0931bbe0ce7c0a612701a3dc86f6c39e0667c2d8fb2",
+      "proof_status": "proved",
+      "explicit_inputs": "See exact quantified signature and CORRESPONDENCE.md",
+      "challenge": "comparators/PaperComparator/Challenge.lean",
+      "solution": "comparators/PaperComparator/Solution.lean"
+    }
+  ]
+}

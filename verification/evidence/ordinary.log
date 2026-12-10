@@ -1,0 +1,16 @@
+Historical check, 6 December 2026. Selected output.
+Historical ordinary verification
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+ordinary-build	0
+dependency-revisions	0
+solution-build	0
+statement-probes	0
+declaration-audit	0
+statement-axioms	0
+axiom-allowlist	0
+solution-replay	0
+Build completed successfully (6571 jobs).
+✔ [6563/6563] Built PaperComparator.Solution (4.9s)
+Build completed successfully (6563 jobs).
+23 exact signatures and solutions. All intentional holes are in Challenge.lean.
+All 23 transitive axiom sets satisfy the allowlist.
