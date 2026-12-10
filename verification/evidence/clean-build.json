@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-10",
+  "source_commit": "9a08ae087c81ec620fe45f21bdbc18cdd2aca6b8",
+  "platform": "Linux x86_64",
+  "lean": "leanprover/lean4:v4.35.0",
+  "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "mathematical_source_sha256": "eb0e005a5edc71181b32408e01ab15161d52aba797a0ec652a6fd6993bd4b6aa",
+  "command": "bash scripts/verify.sh",
+  "commands": [
+    "lake --no-ansi build",
+    "lake --no-ansi build +PaperComparator.Solution",
+    "lake env lean -DautoImplicit=false verification/Check.lean",
+    "python3 -B verification/check.py --axiom-log <statement log>"
+  ],
+  "statuses": {
+    "build": "0",
+    "solution": "0",
+    "statements-and-axioms": "0",
+    "axiom-policy": "0",
+    "overall": "0"
+  },
+  "freshly_compiled_modules_by_namespace": {
+    "SymplecticOrthogonal": 153,
+    "InverseWishart": 41,
+    "ExchangeableArrays": 79,
+    "InterlacingDiffusions": 56,
+    "CauchyMoments": 110,
+    "ISDE": 383,
+    "JointMoments": 47,
+    "OV": 89,
+    "LaguerreEvolution": 304,
+    "LaguerrePilot": 9,
+    "LaguerreGeneral": 126,
+    "OrbitalBeta": 262,
+    "MatrixBougerol": 185,
+    "OrbitalBetaRandomEntire": 8,
+    "DistinguishedPainleve": 37,
+    "HuaPickrell": 121,
+    "SineBetaBKT": 1,
+    "BaileyKeating": 162
+  },
+  "artifact_isolation": "Package and 14 bundled companion build roots started empty in task-local tmpfs. Eight matching public dependency build caches were mounted read-only. No external companion artifacts were used.",
+  "lean_threads": 2,
+  "axiom_declarations_checked": 23,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "raw_log_sha256": {
+    "build": "cb5445be3245b2fdac523449dd8271fc579893595ed341beef412340930ed2ce",
+    "solution": "d030f6dd9668d33c08efbedc044c9aa7ef19423e46386cdbb2c4776f0bf8ee9e",
+    "statements-and-axioms": "9981a3fc27aea938d3e4d6408179e1b106bc0e3d3b898feccf1ebec11811277d",
+    "axiom-policy": "e29660b3adeaa026e5c4d08da1a8208776c1564e9f119e828b69c3f525284425"
+  },
+  "scope": "Ordinary compilation, full type consumers and transitive axiom checks. Comparator and independent kernel evidence remains historical."
+}

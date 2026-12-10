@@ -1,0 +1,202 @@
+Clean build of the bundled source package, 10 December 2026
+Source commit 9a08ae087c81ec620fe45f21bdbc18cdd2aca6b8
+Command: bash scripts/verify.sh
+
+build	0
+solution	0
+statements-and-axioms	0
+axiom-policy	0
+overall	0
+
+Selected compilation output
+
+build
+✔ [2173/2216] Built SymplecticOrthogonal.FinitePowerSums (3.7s)
+✔ [2952/2974] Built SymplecticOrthogonal.PowerSums (4.3s)
+✔ [3293/3303] Built SymplecticOrthogonal.PainleveAlgebra (1.9s)
+✔ [3296/3305] Built SymplecticOrthogonal.Ensembles (2.5s)
+✔ [3298/3306] Built SymplecticOrthogonal.BesselScale (2.6s)
+✔ [3299/3306] Built SymplecticOrthogonal.Groups (4.9s)
+✔ [3300/3306] Built SymplecticOrthogonal.Painleve (2.7s)
+✔ [3303/3308] Built SymplecticOrthogonal.GroupMoments (2.4s)
+✔ [3313/3322] Built SymplecticOrthogonal.Applications (3.4s)
+✔ [3408/3425] Built SymplecticOrthogonal.LaguerreKernelFirstMean (5.2s)
+✔ [3412/3441] Built SymplecticOrthogonal.JacobiPowerSumAssembly (4.3s)
+✔ [3417/3444] Built SymplecticOrthogonal.JacobiUniformMoments (6.6s)
+✔ [3418/3455] Built SymplecticOrthogonal.JacobiMehlerHeine (7.3s)
+✔ [3419/3455] Built SymplecticOrthogonal.BesselQuarterCorrelation (2.9s)
+✔ [3422/3455] Built SymplecticOrthogonal.JacobiProjection (2.9s)
+✔ [3424/3455] Built SymplecticOrthogonal.JacobiFirstMean (6.9s)
+✔ [3425/3455] Built SymplecticOrthogonal.CountBonferroni (3.5s)
+✔ [3426/3455] Built SymplecticOrthogonal.PowerSumConvergence (4.4s)
+✔ [3427/3455] Built SymplecticOrthogonal.PowerSumMoments (4.6s)
+✔ [3429/3455] Built SymplecticOrthogonal.JointCountMoments (4.7s)
+✔ [3430/3455] Built SymplecticOrthogonal.JacobiOrthogonality (7.9s)
+✔ [3431/3455] Built SymplecticOrthogonal.Proposition2_1 (1.8s)
+✔ [3433/3459] Built SymplecticOrthogonal.JacobiProjectionLaw (6.2s)
+✔ [3436/3462] Built SymplecticOrthogonal.JacobiProjectionLimit (7.5s)
+✔ [3442/3473] Built SymplecticOrthogonal.JacobiCorrelationLimit (3.3s)
+✔ [3499/3532] Built SymplecticOrthogonal.EigenangleJacobi (5.9s)
+✔ [3501/3532] Built SymplecticOrthogonal.JacobiDerivativeProduct (4.5s)
+✔ [3503/3532] Built SymplecticOrthogonal.HaarCharacteristicLaw (3.7s)
+✔ [3504/3532] Built SymplecticOrthogonal.BesselQuarterMeasure (5.2s)
+✔ [3507/3534] Built SymplecticOrthogonal.EigenangleTilt (3.6s)
+✔ [3508/3534] Built SymplecticOrthogonal.JacobiCountBounds (4.7s)
+✔ [3509/3534] Built SymplecticOrthogonal.JacobiFactorialLimit (3.2s)
+✔ [3513/3542] Built SymplecticOrthogonal.BesselMeanReduction (4.1s)
+✔ [3515/3542] Built SymplecticOrthogonal.TorusCharacteristic (3.5s)
+✔ [3516/3542] Built SymplecticOrthogonal.BesselSupport (3.3s)
+✔ [3520/3542] Built SymplecticOrthogonal.BesselKernelFirstMean (6.4s)
+✔ [3521/3542] Built SymplecticOrthogonal.JacobiElementaryPatterns (4.9s)
+✔ [3523/3542] Built SymplecticOrthogonal.HaarRealCoefficients (4.6s)
+✔ [3525/3545] Built SymplecticOrthogonal.JacobiProductMomentBounds (5.9s)
+✔ [3526/3545] Built SymplecticOrthogonal.OrderedPointCounts (2.5s)
+✔ [3527/3545] Built SymplecticOrthogonal.JacobiEdgeTightness (3.0s)
+✔ [3528/3551] Built SymplecticOrthogonal.BesselSummability (5.4s)
+✔ [3530/3551] Built SymplecticOrthogonal.PositiveTimePowerSums (2.9s)
+✔ [3531/3551] Built SymplecticOrthogonal.JacobiWindowMoments (3.4s)
+✔ [3535/3555] Built SymplecticOrthogonal.JacobiGammaRatios (3.5s)
+✔ [3539/3557] Built SymplecticOrthogonal.JacobiOrderedLimit (4.9s)
+✔ [3540/3585] Built SymplecticOrthogonal.JacobiHankelMultinomial (2.0s)
+✔ [3557/3585] Built SymplecticOrthogonal.JacobiCountPartition (3.0s)
+✔ [3559/3585] Built SymplecticOrthogonal.JacobiMonicGamma (4.1s)
+✔ [3562/3585] Built SymplecticOrthogonal.JacobiPureMoments (2.7s)
+✔ [3563/3585] Built SymplecticOrthogonal.LaguerreElementaryIntegrability (3.9s)
+✔ [3564/3585] Built SymplecticOrthogonal.JacobiHardEdge (2.9s)
+✔ [3565/3585] Built SymplecticOrthogonal.BesselOrderedLaw (5.6s)
+✔ [3567/3585] Built SymplecticOrthogonal.Proposition2_5 (3.3s)
+✔ [3568/3585] Built SymplecticOrthogonal.JacobiPureGammaProducts (6.2s)
+✔ [3569/3586] Built SymplecticOrthogonal.LaplaceJets (3.5s)
+✔ [3570/3586] Built SymplecticOrthogonal.JacobiElementaryLimit (3.4s)
+✔ [3571/3586] Built SymplecticOrthogonal.JacobiPureAsymptotics (4.8s)
+✔ [3572/3586] Built SymplecticOrthogonal.JacobiBesselLaplaceEndpoint (3.4s)
+✔ [3574/3586] Built SymplecticOrthogonal.JacobiRealElementaryBound (3.4s)
+✔ [3575/3586] Built SymplecticOrthogonal.JacobiDerivativeCoefficients (3.4s)
+✔ [3576/3587] Built SymplecticOrthogonal.Corollary1_7 (3.5s)
+✔ [3577/3587] Built SymplecticOrthogonal.BesselLaplaceRightDerivatives (2.6s)
+✔ [3579/3589] Built SymplecticOrthogonal.JacobiElementaryMoments (3.8s)
+ℹ [3580/3590] Built SymplecticOrthogonal.JacobiHankelEntry (4.5s)
+✔ [3582/3590] Built SymplecticOrthogonal.JacobiAngularMoments (3.6s)
+✔ [3583/3590] Built SymplecticOrthogonal.JacobiShiftedHankel (3.7s)
+✔ [3584/3590] Built SymplecticOrthogonal.JacobiLowOrderLaplaceRecurrences (10s)
+✔ [3585/3591] Built SymplecticOrthogonal.JacobiHankelDeformation (7.4s)
+✔ [3588/3607] Built SymplecticOrthogonal.JacobiEntryJets (4.3s)
+✔ [3637/3660] Built SymplecticOrthogonal.JacobiTorusMoments (3.7s)
+✔ [3667/3691] Built SymplecticOrthogonal.LaguerreTodaDeterminant (2.3s)
+✔ [3668/3691] Built SymplecticOrthogonal.LaguerreReciprocalMaximum (5.0s)
+✔ [3669/3691] Built SymplecticOrthogonal.LaguerreTodaGram (3.3s)
+✔ [3670/3691] Built SymplecticOrthogonal.Theorem1_6Assembly (3.8s)
+✔ [3671/3691] Built SymplecticOrthogonal.HaarAngularMoments (4.5s)
+✔ [3673/3694] Built SymplecticOrthogonal.JacobiLaguerreSigma (3.3s)
+✔ [3674/3694] Built SymplecticOrthogonal.JacobiHankelTraceRecurrence (4.6s)
+✔ [3677/3694] Built SymplecticOrthogonal.LaguerreTodaAssembly (5.6s)
+✔ [3678/3695] Built SymplecticOrthogonal.LaguerreReciprocalMass (5.3s)
+✔ [3682/3698] Built SymplecticOrthogonal.Corollary1_8 (8.3s)
+✔ [3685/3698] Built SymplecticOrthogonal.LaguerreTodaLimit (3.3s)
+✔ [4072/4083] Built SymplecticOrthogonal.MinorMoments (2.0s)
+✔ [4075/4083] Built SymplecticOrthogonal.JacobiHankelJetOperators (3.5s)
+✔ [4076/4086] Built SymplecticOrthogonal.LaguerreMinorTransfer (3.8s)
+⚠ [4080/4112] Built SymplecticOrthogonal.LaguerreMomentAssembly (2.9s)
+✔ [4084/4112] Built SymplecticOrthogonal.JacobiHankelHookRecurrence (3.7s)
+✔ [4085/4112] Built SymplecticOrthogonal.OrthogonalIntegerMoments (3.8s)
+✔ [4086/4112] Built SymplecticOrthogonal.JacobiPolynomialWitness (3.4s)
+✔ [4087/4112] Built SymplecticOrthogonal.JacobiVandermondePower (3.4s)
+✔ [4088/4112] Built SymplecticOrthogonal.LaplaceSigmaReconstruction (3.1s)
+✔ [4090/4112] Built SymplecticOrthogonal.JacobiLaplaceAnalytic (2.8s)
+✔ [4094/4112] Built SymplecticOrthogonal.JacobiPolynomialDerivative (2.0s)
+✔ [4095/4112] Built SymplecticOrthogonal.JacobiMixedPolynomialInduction (6.4s)
+✔ [4096/4112] Built SymplecticOrthogonal.JacobiGeneralLaplaceRecurrences (5.6s)
+✔ [4097/4112] Built SymplecticOrthogonal.HaarTorusOrthogonality (5.4s)
+✔ [4099/4113] Built SymplecticOrthogonal.HaarTorusCharacterExpansion (4.4s)
+✔ [4100/4113] Built SymplecticOrthogonal.JacobiMixedWardRules (7.3s)
+✔ [4102/4113] Built SymplecticOrthogonal.JacobiHankelHookInitial (3.8s)
+✔ [4103/4113] Built SymplecticOrthogonal.JacobiPartitionOrders (2.9s)
+✔ [4105/4113] Built SymplecticOrthogonal.JacobiNormalizedRecurrences (2.6s)
+✔ [4106/4113] Built SymplecticOrthogonal.JacobiHankelScaledHookInitial (2.8s)
+✔ [4107/4113] Built SymplecticOrthogonal.JacobiEmptyTraceRecurrence (2.0s)
+✔ [4108/4113] Built SymplecticOrthogonal.JacobiMixedListLimit (2.4s)
+✔ [4109/4113] Built SymplecticOrthogonal.JacobiHankelScaledEmptyRecurrence (3.9s)
+✔ [4110/4114] Built SymplecticOrthogonal.JacobiEmptyTraceElimination (3.7s)
+✔ [4111/4114] Built SymplecticOrthogonal.JacobiMixedRepresentations (3.0s)
+✔ [4113/4122] Built SymplecticOrthogonal (2.0s)
+✔ [4222/4237] Built SymplecticOrthogonal.BarnesPortfolio (3.2s)
+✔ [5756/5760] Built SymplecticOrthogonal.BesselExistence (4.2s)
+⚠ [6165/6178] Built SymplecticOrthogonal.JacobiHankelExpansion (7.2s)
+✔ [6167/6178] Built SymplecticOrthogonal.JacobiLaguerreDeterminant (4.0s)
+⚠ [6171/6191] Built SymplecticOrthogonal.LaguerreBoundaryStatistics (5.2s)
+✔ [6172/6192] Built SymplecticOrthogonal.HaarAsymptoticPortfolio (3.6s)
+✔ [6173/6195] Built SymplecticOrthogonal.JacobiHankelHookTransport (3.7s)
+✔ [6177/6195] Built SymplecticOrthogonal.LaguerreSpectralLimit (5.4s)
+✔ [6180/6195] Built SymplecticOrthogonal.LaguerreSmallMoments (21s)
+✔ [6184/6199] Built SymplecticOrthogonal.JacobiPainlevePortfolio (6.3s)
+✔ [6186/6199] Built SymplecticOrthogonal.JacobiHankelAppendixB (5.6s)
+✔ [6189/6201] Built SymplecticOrthogonal.LaguerreCornerLaw (5.1s)
+✔ [6193/6202] Built SymplecticOrthogonal.LaguerreMomentPortfolio (4.4s)
+✔ [6197/6202] Built SymplecticOrthogonal.BesselPortfolio (5.1s)
+⚠ [6199/6207] Built SymplecticOrthogonal.BesselTodaPortfolio (4.4s)
+✔ [6200/6207] Built SymplecticOrthogonal.BesselSmallMoments (6.8s)
+✔ [6204/6208] Built SymplecticOrthogonal.Corollary1_8Portfolio (3.0s)
+⚠ [6223/6248] Built SymplecticOrthogonal.PolynomialDerivativeMoments (5.4s)
+✔ [6225/6248] Built SymplecticOrthogonal.JacobiHankelHookMatrices (2.3s)
+⚠ [6226/6248] Built SymplecticOrthogonal.JacobiPainleveDegeneration (6.6s)
+✔ [6228/6249] Built SymplecticOrthogonal.JacobiHankelScaledNormalization (5.6s)
+⚠ [6230/6249] Built SymplecticOrthogonal.BesselElementaryLaplace (7.0s)
+⚠ [6233/6259] Built SymplecticOrthogonal.PolynomialDerivativeAsymptotics (9.0s)
+✔ [6238/6267] Built SymplecticOrthogonal.MixedLaplaceJets (2.9s)
+✔ [6239/6267] Built SymplecticOrthogonal.JacobiHankelPositiveTime (5.8s)
+✔ [6241/6267] Built SymplecticOrthogonal.JacobiElementaryCoupling (3.4s)
+✔ [6253/6270] Built SymplecticOrthogonal.JacobiHankelHookIdentities (5.1s)
+✔ [6254/6270] Built SymplecticOrthogonal.JacobiHankelAppendixProducts (6.9s)
+✔ [6256/6270] Built SymplecticOrthogonal.JacobiHankelHookEvolution (4.3s)
+✔ [6257/6270] Built SymplecticOrthogonal.JacobiHankelHookDegreeCore (5.4s)
+✔ [6259/6270] Built SymplecticOrthogonal.JacobiHankelHookJets (5.1s)
+✔ [6260/6277] Built SymplecticOrthogonal.JacobiHankelHookLowerDegree (4.5s)
+✔ [6261/6277] Built SymplecticOrthogonal.JacobiHankelScaledHookRecurrence (4.6s)
+✔ [6262/6277] Built SymplecticOrthogonal.JacobiHankelEmptyDegree (7.4s)
+✔ [6265/6277] Built SymplecticOrthogonal.JacobiHankelHookInitialDegree (4.8s)
+✔ [6266/6279] Built SymplecticOrthogonal.JacobiHankelScaledHookNumerator (7.4s)
+✔ [6267/6279] Built SymplecticOrthogonal.JacobiHankelDegreeAssembly (6.6s)
+ℹ [6270/6279] Built SymplecticOrthogonal.JacobiHankelHookHigherDegree (6.5s)
+✔ [6271/6279] Built SymplecticOrthogonal.JacobiHankelPositiveDegree (4.6s)
+✔ [6274/6279] Built SymplecticOrthogonal.JacobiHankelHookDegree (4.4s)
+✔ [6276/6281] Built SymplecticOrthogonal.JacobiHankelPaperProof (4.1s)
+✔ [6531/6571] Built SymplecticOrthogonal.PolynomialDerivativeLaplaceEndpoint (6.9s)
+⚠ [6567/6571] Built SymplecticOrthogonal.HaarUSpPortfolio (4.1s)
+✔ [6569/6571] Built SymplecticOrthogonal.HaarSOPortfolio (4.4s)
+✔ [6570/6571] Built SymplecticOrthogonal.HaarGroupTheorems (4.2s)
+Build completed successfully (6571 jobs).
+
+solution
+✔ [6563/6563] Built PaperComparator.Solution (5.3s)
+Build completed successfully (6563 jobs).
+
+Exact-type and transitive-axiom output
+'PaperComparator.bessel_lawExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.bessel_orderedLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.jacobi_isProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.proposition2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.proposition2_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.exists_jacobiElementary_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.theorem1_3_USp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.theorem1_3_SO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.proposition1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.corollary1_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.corollary1_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.corollary1_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.proposition4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.proposition4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.jacobi_painleveV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.jacobi_painleveV_of_admissible_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.bessel_painleveIII' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.theorem1_9_via_shiftedHankel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.theorem1_6_via_shiftedHankel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.corollary1_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperComparator.elementaryLaplaceRepresentation_via_shiftedHankel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperComparator.polynomialDerivativeConstant_laplaceRepresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperComparator.besselLaplace_eq_exp_integral_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS: all 23 reported transitive axiom sets satisfy the allowlist.
